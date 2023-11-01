@@ -2,6 +2,7 @@
 ![Таблица 1](https://github.com/Loker101/project13/blob/main/%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0%201.jpg)
 ## Итог к таблицы Особенности процесса выявления и анализа требований к ПП
 ![](https://github.com/Loker101/project13/blob/main/%D0%B8%D1%82%D0%BE%D0%B3%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0%201.jpg)
+
 Значимость этой категории 0.6
 ## Квалификационные характеристики разработчиков проекта
 ![](https://github.com/Loker101/project13/blob/main/%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0%202.jpg)
